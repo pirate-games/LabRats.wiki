@@ -1,3 +1,5 @@
+# Multiplayer
+
 This game is entirely multiplayer and currently uses Unity's **Netcode for GameObjects v1.7.1**. 
 There are several steps that need to be taken in order to have an object to be interactable in multiplayer.
 
@@ -10,9 +12,10 @@ Netcode provides us with a few scripts that we can use that can synchronize the 
 
 All interactable objects need to have the NetworkObject script in order to work. The NetworkTransform script makes sure that the object's transform, what contains the position, rotation and scale of the object, gets synchronized in both instances. 
 
-To sync other variables like booleans floats that do not represent the object's transform, it's best to use NetworkVariables, which are set with the method ServerRpc and are retrieved with the method ClientRpc. These two methods are also provided by Netcode.
+To sync other variables like booleans or floats that do not represent the object's transform, it's best to use NetworkVariables, which are set with the method ServerRpc and are retrieved with the method ClientRpc. These two methods are also provided by Netcode.
 
 [example] > Look at Wobble.cs and insert the code here
+
 
 ServerRpc is a method that the client can invoke. It will run code on the server side of the network. Useful when you have some methods that require the server's permission.
 
@@ -23,4 +26,9 @@ Normally, grabbing objects are only permissible for the server side of the netwo
 
 >What used to be Sphere.cs
 
-TODO: add documentation links
+If you need anymore information, it's best to check out this [documentation](https://docs-multiplayer.unity3d.com/netcode/current/about/) 
+
+
+Sources:
+https://docs-multiplayer.unity3d.com/netcode/current/advanced-topics/message-system/serverrpc/
+https://docs-multiplayer.unity3d.com/netcode/current/advanced-topics/message-system/clientrpc/
