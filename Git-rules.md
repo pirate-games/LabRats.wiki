@@ -3,16 +3,20 @@ To keep a clean overview of the git, and to prevent merge conflicts and errors, 
 
 ## Branching Guidelines 
 When creating branch names, adhere to the following conventions: 
-**Word Separation: **
+
+Word Separation:
 * Utilize hyphens (-) to separate words in the branch name. 
-**Capitalization: **
+
+Capitalization:
 * Avoid capital letters in branch names. 
-**Start with Category Words: **
-* Initiate the branch name with category words that provide context. 
-**Conciseness: **
+
+Start with Category Words: 
+* Initiate the branch name with category words that provide context. (such as f for feature or b for bug)
+
+Conciseness: 
 * Keep branch names short and concise for clarity and brevity. 
 
-**Branching Structure: **
+Branching Structure: 
 * h- hotfix, for promptly addressing critical issues, typically employing temporary solutions. 
 * b- bugfix, for resolving identified bugs in the codebase. 
 * f- feature, for introducing, removing, or modifying a specific feature. 
@@ -25,9 +29,10 @@ When creating branch names, adhere to the following conventions:
   * Seek permission from the branch owner before using another branch. Utilize branches from the system that works effectively. 
 ### Pull requests
   * When creating a pull request we don’t squash the commits in order to keep the commit messages.
-  * When a pull request is made, Jordy and either Caleigh or Jordi review the code before pulling.
+  * When a pull request is made, the lead developer reviews the code before pulling.
 ### Example branch names
 f-player-movement 
+
 t-new-multiplayer-environment
 
 ### C# coding conventions
