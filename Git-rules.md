@@ -4,7 +4,7 @@ To keep a clean overview of the git, and to prevent merge conflicts and errors, 
 ## Branching Guidelines 
 When creating branch names, adhere to the following conventions: 
 * Word Separation: 
-* * Utilize hyphens (-) to separate words in the branch name. 
+  * Utilize hyphens (-) to separate words in the branch name. 
 * Capitalization: 
 * * Avoid capital letters in branch names. 
 * Start with Category Words: 
