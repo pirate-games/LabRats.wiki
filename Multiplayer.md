@@ -12,6 +12,10 @@ Netcode provides us with a few scripts that we can use that can synchronize the 
 
 All interactable objects need to have the NetworkObject script in order to work. The NetworkTransform script makes sure that the object's transform, what contains the position, rotation and scale of the object, gets synchronized in both instances. 
 
+### Important
+
+When adding objects to a hierarchy, it is important to note that when you add an interactive object as a child to another GameObject in the scene hierarchy, you will have to add the NetworkObject script the the parent of that interactive object, all the way to the root object. 
+
 ## NetworkVariables
 
 To sync other variables like booleans or floats that do not represent the object's transform, it's best to use NetworkVariables, which are set with the method ServerRpc and are retrieved with the method ClientRpc. These two methods are also provided by Netcode.
@@ -29,12 +33,11 @@ Normally, grabbing objects are only permissible for the server side of the netwo
 
 If you need more information, it's best to check out this [page](https://docs-multiplayer.unity3d.com/netcode/current/about/) with Netcode's documentation. 
 
-## Important
-
-
 
 # Sources
 
 https://docs-multiplayer.unity3d.com/netcode/current/advanced-topics/message-system/serverrpc/
 
 https://docs-multiplayer.unity3d.com/netcode/current/advanced-topics/message-system/clientrpc/
+
+https://docs-multiplayer.unity3d.com/netcode/current/basics/networkvariable/
