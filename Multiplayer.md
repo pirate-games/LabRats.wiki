@@ -16,7 +16,7 @@ To sync other variables like booleans or floats that do not represent the object
 
 [example] > Look at Wobble.cs and insert the code here
 
-
+## NetworkVariables
 **ServerRpc** is a method that the client can invoke. It will run code on the server side of the network. Useful when you have some methods that require the server's permission.
 
 **ClientRpc** is a method that the server can invoke. It will run code on the client side of the network. 
