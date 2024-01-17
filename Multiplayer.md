@@ -17,16 +17,16 @@ To sync other variables like booleans or floats that do not represent the object
 [example] > Look at Wobble.cs and insert the code here
 
 
-ServerRpc is a method that the client can invoke. It will run code on the server side of the network. Useful when you have some methods that require the server's permission.
+**ServerRpc** is a method that the client can invoke. It will run code on the server side of the network. Useful when you have some methods that require the server's permission.
 
-ClientRpc is a method that the server can invoke. It will run code on the client side of the network. 
+**ClientRpc** is a method that the server can invoke. It will run code on the client side of the network. 
 
 
 Normally, grabbing objects are only permissible for the server side of the network, which is often the player that hosts. Clients are unable to change the variables or even interact. In order to pass over this permission, you may use this script
 
 >What used to be Sphere.cs
 
-If you need anymore information, it's best to check out this [documentation](https://docs-multiplayer.unity3d.com/netcode/current/about/) 
+If you need more information, it's best to check out this [page](https://docs-multiplayer.unity3d.com/netcode/current/about/) with Netcode's documentation. 
 
 
 Sources:
