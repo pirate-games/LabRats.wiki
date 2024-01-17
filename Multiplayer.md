@@ -3,7 +3,7 @@
 This game is entirely multiplayer and currently uses Unity's **Netcode for GameObjects v1.7.1**. 
 There are several steps that need to be taken in order to have an object to be interactable in multiplayer.
 
-1. Scripts
+## Scripts
 Netcode provides us with a few scripts that we can use that can synchronize the object's data. These two scripts are:
 
 * NetworkObject
