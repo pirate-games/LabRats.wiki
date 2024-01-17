@@ -20,7 +20,50 @@ When adding objects to a hierarchy, it is important to note that when you add an
 
 To sync other variables like booleans or floats that do not represent the object's transform, it's best to use NetworkVariables, which are set with the method ServerRpc and are retrieved with the method ClientRpc. These two methods are also provided by Netcode.
 
-[example] > Look at Wobble.cs and insert the code here
+Code from Lab Rats/Assets/Lab/Materials/General/Liquid/Wobble.cs
+<pre>
+    //NetworkVariables
+    NetworkVariable<Color> thisColor = new NetworkVariable<Color>();
+    NetworkVariable<float> fillHeight = new NetworkVariable<float>();
+    NetworkVariable<float> intensity = new NetworkVariable<float>();
+
+    //When spawning the object in the scene, set these networkvariables in this method
+    public override void OnNetworkSpawn()
+    {
+        base.OnNetworkSpawn();
+
+        if (IsHost)
+        {
+            CalculateValuesServerRpc();
+            SetValue();
+        }
+        else
+        {
+            Debug.Log("SetMaterial");
+            SetValue();
+        }
+    }
+
+    private void SetValue()
+    {
+        Debug.Log("SetValue");
+        rend.material.SetFloat("_EmissionIntemsity", intensity.Value);
+        rend.material.SetFloat("_Fill", fillHeight.Value);
+        rend.material.SetColor("_EmissonColor", thisColor.Value);  // Fix the typo here
+        rend.material.SetColor("_LiquidColor", thisColor.Value);
+        rend.material.SetColor("_SurfaceColor", thisColor.Value);
+    }
+
+    [ServerRpc]
+    private void CalculateValuesServerRpc()
+    {
+        float randomHue = Random.Range(0f, 1f);
+         intensity.Value = Random.Range(3, 9);
+         fillHeight.Value = Random.Range(0.485f, 0.52f);
+        // Set saturation and value to their maximum for full color strength
+        thisColor.Value = Color.HSVToRGB(randomHue, 1f, 1f);
+    }
+</pre>
 
 **ServerRpc** is a method that the client can invoke. It will run code on the server side of the network. Useful when you have some methods that require the server's permission.
 
