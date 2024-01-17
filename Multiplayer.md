@@ -4,7 +4,7 @@ This game is entirely multiplayer and currently uses Unity's **Netcode for GameO
 There are several steps that need to be taken in order to have an object to be interactable in multiplayer.
 
 ## Scripts
-Netcode provides us with a few scripts that we can use that can synchronize the object's data. These two scripts are:
+Netcode provides us with a few scripts that we can use to synchronize the object's data in both instances of the scene. These two scripts are:
 
 * NetworkObject
  
