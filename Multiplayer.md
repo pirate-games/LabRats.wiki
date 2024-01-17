@@ -96,9 +96,8 @@ Example (SynchKnob.cs):
 </pre>
 
 
-Normally, grabbing objects are only permissible for the server side of the network, which is often the player that hosts. Clients are unable to change the variables or even interact. In order to pass over this permission, you may use this script
+Normally, grabbing objects are only permissible for the server side of the network, which is often the player that hosts. Clients are unable to change the variables or even interact. In order to pass over this permission, you will have to add this [script](https://github.com/pirate-games/LabRats/blob/f-water-color/Lab%20Rats/Assets/BackUpSphere/Sphere.cs) to the object in question.
 
->What used to be MultiPlayerGrab.cs
 
 If you need more information, it's best to check out this [page](https://docs-multiplayer.unity3d.com/netcode/current/about/) with Netcode's documentation. 
 
