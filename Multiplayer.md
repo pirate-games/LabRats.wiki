@@ -32,4 +32,5 @@ If you need more information, it's best to check out this [page](https://docs-mu
 # Sources
 
 https://docs-multiplayer.unity3d.com/netcode/current/advanced-topics/message-system/serverrpc/
+
 https://docs-multiplayer.unity3d.com/netcode/current/advanced-topics/message-system/clientrpc/
