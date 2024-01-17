@@ -69,6 +69,32 @@ Code from Lab Rats/Assets/Lab/Materials/General/Liquid/Wobble.cs
 
 **ClientRpc** is a method that the server can invoke. It will run code on the client side of the network. 
 
+### Important
+
+When using any methods like ServerRpc or ClientRpc, any methods that uses the ServerRpc must have the ServerRpc or ClientRpc Suffix in the method name, and [ServerRpc] or [ClientRpc] methods on top of the method. The class that holds these functions must also inherit from the NetworkBehaviour class instead of the MonoBehaviour.
+
+Example (SynchKnob.cs):
+
+<pre>
+
+    [ServerRpc(RequireOwnership = false)]
+    public void ChangeValueServerRpc(float value, ServerRpcParams serverRpcParams = default)
+    {
+        if (knob == null) return;
+        var clientId = serverRpcParams.Receive.SenderClientId;
+        if (NetworkManager.ConnectedClients.ContainsKey(clientId))
+        {
+            ChangeValueClientRpc(value, clientId);
+        }
+    }
+
+    [ClientRpc]
+    private void ChangeValueClientRpc(float value, ulong clientId)
+    {
+        knob.value = value;
+    }
+</pre>
+
 
 Normally, grabbing objects are only permissible for the server side of the network, which is often the player that hosts. Clients are unable to change the variables or even interact. In order to pass over this permission, you may use this script
 
