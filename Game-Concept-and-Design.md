@@ -12,6 +12,16 @@ We came to the conclusion that our target audience is kids in middle school, and
 The design of the game changed a lot over time, and in some ways can still be adjusted slightly. Though the game flow and look and feel should stay the same at all times (otherwise it isn't Lab Rats anymore!). Most of our design is in our beautiful Miro board: [Miro Board](https://miro.com/app/board/uXjVNJ413wA=/)
 
 ### Inspirations
+This game is inspired by other multiplayer games where you have to think together to solve puzzles, such as:
+* We were here
+* Portal/Portal 2
+* Keep talking nobody explodes
+
+With one of our previous game concepts we decided to also go looking for other educative science games, mainly in VR, and took inspiration from those. Even though we ended up removing a lot of those ideas with our current game concept, there is still some of it visible in our game design. These games included:
+* Tablecraft
+* HoloLAB Champions
+* i FORGOT THE NAME OF THE GAME WITH THE FUNNY DANCING DUDES IN SPACE????
+
 
 
 ### Game flow and the puzzles
