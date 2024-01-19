@@ -22,8 +22,6 @@ With one of our previous game concepts we decided to also go looking for other e
 * HoloLAB Champions
 * i FORGOT THE NAME OF THE GAME WITH THE FUNNY DANCING DUDES IN SPACE????
 
-
-
 ### Game flow and the puzzles
 
 ### Look and feel
