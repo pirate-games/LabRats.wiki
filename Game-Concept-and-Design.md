@@ -23,5 +23,14 @@ With one of our previous game concepts we decided to also go looking for other e
 * i FORGOT THE NAME OF THE GAME WITH THE FUNNY DANCING DUDES IN SPACE????
 
 ### Game flow and the puzzles
+As shown in the miro board, the game takes place in a lab environment which is divided into different sections. If you look at the left "Visual layout" you can see a simple topdown view of the lab with the sections indicated. The players start in a lobby room until there are at least two people, after which the doors open to the main room. 
+
+The whole main room, including the red and blue sections, is free for the player to roam and experiment with. In this environment the players can find two puzzles and corresponding hints hidden around the area. There is the steam puzzle and the oven puzzle, and only the steam puzzle can be solved at this point, as the oven is the very last puzzle that can only be done when the other puzzles are solved. When the players solve the steam puzzle, they receive a steel block. There is also a door which is meant to be broken down by solving a puzzle, the door to the tool room, but we haven't gotten the time to implement that yet. Breaking down the door would reward the players with a key mould that can be used in the final puzzle.
+
+The tool room includes a safe with a code, which is the answers of three questions combined. The questions can be found in a hint and can be solved by doing three different experiments in the tool room. When the questions are answered correctly and the code is entered into the safe, the players will receive the second steel block.
+
+Together with two steel blocks and a key mould, the players can move on to the oven puzzle, where they have to figure out what the code is to turn the oven on, place the two steel blocks into the mechanism and place the steel block in position. Doing all this in the right way will result in the steel blocks being melted and poured into the mould, which produces a nice key.
+
+The key can then be used in the main room on the exit door, so they can escape the escape room!
 
 ### Look and feel
