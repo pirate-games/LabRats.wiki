@@ -34,3 +34,4 @@ Together with two steel blocks and a key mould, the players can move on to the o
 The key can then be used in the main room on the exit door, so they can escape the escape room!
 
 ### Look and feel
+Our initial goal was to have a cartoony goofy vibe in the lab, with mostly just a regular lab environment with a cartoon shader on top of it. We bought an assetpack that has a bunch of lab equipment and 
