@@ -38,7 +38,7 @@ Our initial goal was to have a cartoony goofy vibe in the lab, with mostly just 
 
 For the aesthetics of this game we didn't really take inspiration from any other games, except for the cartoon shader idea that never happened. We found an asset pack and built the game with what we had.
 
-#The puzzles
+# The puzzles
 In the design we made a bunch of puzzles, some of which we changed over time or completely removed from the concept. Here are all the puzzles that we thought through well enough to be worthy of being in the game, whether they've made it into the game or not will be mentioned.
 
 ### 
