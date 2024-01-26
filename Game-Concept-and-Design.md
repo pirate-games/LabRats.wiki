@@ -62,4 +62,6 @@ We did not implement this because the design of this puzzle felt incomplete.
 ### Tool room (in the game)
 The tool room is created to solve only one puzzle, which is the code to the safe in the tool room. The code can be found by answering three questions, which can be done by doing the three experiments in this room.
 
-* The first question "What element is most reactive with water?" can be answered by 
+* The first question "What element is most reactive with water?" can be answered by experimenting with the provided elements and the beakers filled with water. The answer to this question is "Lithium". And yes, there can  be multiple answers correct for this question, but lithium is the most reactive on that is provided in the lab.
+* The second question "What element produces a white-blue flame?" can be answered by experimenting with the bunson burner and the provided elements. The answer is "lead".
+* The third question "What element has the least resistance?" can we answered by exper
