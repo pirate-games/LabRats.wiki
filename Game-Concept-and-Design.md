@@ -41,4 +41,5 @@ For the aesthetics of this game we didn't really take inspiration from any other
 # The puzzles
 In the design we made a bunch of puzzles, some of which we changed over time or completely removed from the concept. Here are all the puzzles that we thought through well enough to be worthy of being in the game, whether they've made it into the game or not will be mentioned.
 
-### 
+### Steam puzzle (in the game)
+Most likely the first puzzle players encounter in the game. The puzzle includes a mechanism consisting of three main parts, a bunch of hints to help solve the puzzle, and a type of material activate the mechanism. 
