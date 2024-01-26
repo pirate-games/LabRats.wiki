@@ -43,3 +43,23 @@ In the design we made a bunch of puzzles, some of which we changed over time or 
 
 ### Steam puzzle (in the game)
 Most likely the first puzzle players encounter in the game. The puzzle includes a mechanism consisting of three main parts, a bunch of hints to help solve the puzzle, and a type of material activate the mechanism. 
+
+On one part of the mechanism there is a steel block (an important piece to escape the lab) which is on a piston that the player can't reach yet. This piston must be pushed upwards so the player can grab the steel block. To do this, steam has to be created in the other part of the mechanism, by heating up the water in the tank in the middle of the puzzle. This can be done by heating up pieces of coal that can be found around the lab with the burner inside the machine, and opening the oxygen vault. The wheel that opens the vault needs to be held in position by one player and the steel block can then be picked up by the other player.
+
+There are two hints placed around the lab and nearby this puzzle that help the players solve it:
+* A hint that shows coal needs to be placed in the fire
+* A hint for how the mechanism works, by creating steam and pushing the piston upwards
+
+Previously this used to be the mercury puzzle, which worked similarly, by pouring mercury in a vat, a steel block would float upwards to be able to be picked up by the players. Because mercury is more dense than steel.
+
+### Door lock puzzle (not in game)
+The door to the tool room was initially designed to be locked, and should be opened by creating a highly reactive solution. The hint would show the left row of the periodic table and water, because those elements react explosively with water. 
+
+The players would then have to activate the solution near the door lock to completely corrode it and open the door.
+
+We did not implement this because the design of this puzzle felt incomplete.
+
+### Tool room (in the game)
+The tool room is created to solve only one puzzle, which is the code to the safe in the tool room. The code can be found by answering three questions, which can be done by doing the three experiments in this room.
+
+* The first question "What element is most reactive with water?" can be answered by 
