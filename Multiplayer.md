@@ -1,7 +1,6 @@
 # Multiplayer
 
 This game is entirely multiplayer and currently uses Unity's **Netcode for GameObjects v1.7.1**. 
-There are several steps that need to be taken in order to have an object to be interactable in multiplayer.
 
 Here is the link to the main documentation page for [NetCode](https://docs-multiplayer.unity3d.com/netcode/current/installation/index.html).
 
