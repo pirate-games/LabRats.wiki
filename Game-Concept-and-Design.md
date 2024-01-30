@@ -1,6 +1,6 @@
-# Description - What is LabRats?
+# Description - What is Lab Rats?
 ### Assignment
-The assignment was created by the Smart education lab, and described that we had the freedom to design and create a __prototype__ of an educational game/application using Emergent technology for STEAM education. For those that don't know, STEAM means Science, technology, engineering, art, and maths. We spent a few weeks designing and brainstorming a game, while also discussing it with our client form the Smart education lab, Anders Bouwer. All together with our coach, Karel Millenaar, we decided to create Lab Rats, with VR and gamified education as our emergent technologies.
+The assignment was created by the teachers at the Smart education lab, and described that we had the freedom to design and create a __prototype__ of an educational game/application using Emergent technology for STEAM education. For those that don't know, STEAM means Science, technology, engineering, art, and maths. We spent a few weeks designing and brainstorming a game, while also discussing it with our client form the Smart education lab, Anders Bouwer. All together with our coach, Karel Millenaar, we decided to create Lab Rats, with VR and gamified education as our emergent technologies.
 
 ### Lab rats in a nutshell
 Lab Rats is a VR multiplayer escape room based in a lab setting, where the players have to work together to solve puzzles and escape the lab. The lab is filled with puzzles and experiments, so the players are using science and chemistry to create their key to escape. The game can be played without any knowledge in science or chemistry at all, with the help of the hints provided with every puzzle. 
@@ -84,6 +84,3 @@ Finally when all the puzzles are completed and the key has been created, the pla
 
 # Additional concepts that have not made it into the game
 The first three weeks of our project were spent on concepting, so because we thought of a concept to work out in ten weeks, we had to make our scope a bit smaller after a few weeks. This results in a couple of concepts missing that we did intend to be included into the game. One of these is the door puzzle for example, which is explained above.
-
-### G.R.L.D.
-Your clumsy robot companion. He used to be the assistant to the scientist in the lab, but is now a little lost without him. Though despite everything, he knows the lab very well and when he finds the two players in his lab, he is more than happy to assist them to get out of there as quick as possible
