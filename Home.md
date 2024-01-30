@@ -9,6 +9,18 @@ The full core of the design can be found on this page:
 * [Game Concept and Design](https://github.com/pirate-games/LabRats/wiki/Game-Concept-and-Design)
 
 ***
+## Potential Additions/Improvements for the next team
+
+if you are the next team continuing this project, here are some suggestions when continuing this project:
+
+* A new Escape room level featuring two or three major puzzles
+
+* A way to disconnect from the scene and reconnect afterwards
+
+* A way to restart the scene
+
+* When adding new rooms, perhaps another menu screen with a selection of levels. 
+
 
 ## Getting Started
 When adding new puzzles or features into the game, there are a few things you will have to understand before you can begin.
