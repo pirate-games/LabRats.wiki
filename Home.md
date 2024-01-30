@@ -1,6 +1,5 @@
 # Lab Rats Information Hub
 
-***
 ## Introduction
 Lab Rats is a game that was part of the Smart Education Lab project. Lab Rats is a multiplayer VR escape room where players must solve chemistry-based puzzles in order to find the key to escape. It's a game designed to make high school students enthusiastic about chemistry. 
 
@@ -8,7 +7,6 @@ The full core of the design can be found on this page:
 
 * [Game Concept and Design](https://github.com/pirate-games/LabRats/wiki/Game-Concept-and-Design)
 
-***
 ## Potential Additions/Improvements for the next team
 
 if you are the next team continuing this project, here are some suggestions when continuing this project:
