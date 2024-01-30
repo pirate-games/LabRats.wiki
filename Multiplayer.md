@@ -117,6 +117,8 @@ public void Enter(T enteringObject)
 }
 </pre>
 
+The socket is used in the conductivity puzzle and the Enter method is called by a TriggerDetector.
+
 # Sources
 
 https://docs-multiplayer.unity3d.com/netcode/current/advanced-topics/message-system/serverrpc/
