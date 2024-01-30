@@ -81,3 +81,9 @@ There are a total of 2 hints for this puzzle, one for the functionality of the o
 
 ### The ending
 Finally when all the puzzles are completed and the key has been created, the players can insert it into the exit door and escape the lab! The players still have freedom to roam the lab, but that is all for our game loop.
+
+# Additional concepts that have not made it into the game
+The first three weeks of our project were spent on concepting, so because we thought of a concept to work out in ten weeks, we had to make our scope a bit smaller after a few weeks. This results in a couple of concepts missing that we did intend to be included into the game. One of these is the door puzzle for example, which is explained above.
+
+### G.R.L.D.
+Your clumsy robot companion. He used to be the assistant to the scientist in the lab, but is now a little lost without him. Though despite everything, he knows the lab very well and when he finds the two players in his lab, he is more than happy to assist them to get out of there as quick as possible
