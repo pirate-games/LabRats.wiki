@@ -4,8 +4,8 @@ This game is entirely multiplayer and currently uses Unity's **Netcode for GameO
 
 Here is the link to the main documentation page for [NetCode](https://docs-multiplayer.unity3d.com/netcode/current/installation/index.html).
 
-## Scripts
-Netcode provides us with a few scripts that we can use to synchronize the object's data in both instances (client-side & host-side) of the scene. These two scripts are:
+## Built-in Scripts
+Netcode provides us with a few built-in scripts that we can use to synchronize the object's data in both instances (client-side & host-side) of the scene. These two scripts are:
 
 * NetworkObject
  
