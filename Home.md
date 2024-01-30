@@ -11,6 +11,10 @@ The full core of the design can be found on this page:
 
 if you are the next team continuing this project, here are some suggestions when continuing this project:
 
+* Implement a periodic table highlighter for the periodic table in the Tool Room
+
+* Have CheckGrabbedObject also detect objects grabbed by the ray interactor
+
 * A new Escape room level featuring two or three major puzzles
 
 * A way to disconnect from the scene and reconnect afterwards
