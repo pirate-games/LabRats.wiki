@@ -105,7 +105,21 @@ The original XRKnob from the Unity XR library does not work with netcode so we w
 
 For the socket interactor only the select entered event works, when grabbing an item out the object gets desynchronised, to avoid this we wrote a new socket script that snaps the position of an object to a given transform, because the new socket doesn't hold on to the object it does not cause a desynch.
 
-![image](https://github.com/pirate-games/LabRats/assets/71704175/620ddff4-a522-443f-943c-a4a80938692e)
+<pre>
+        /// <summary>
+        ///  Places the object in the socket
+        /// </summary>
+        /// <param name="enteringObject"> the game object to snap to the socket </param>
+        public void Enter(T enteringObject)
+        {
+            enteringObject.transform.SetPositionAndRotation(attachTransform.position, attachTransform.rotation);
+
+            if (!enteringObject.TryGetComponent<XRGrabInteractable> (out var m_Interactable)
+                || m_Interactable.firstInteractorSelecting == null) return;
+        
+            m_Interactable.interactionManager.SelectExit(m_Interactable.firstInteractorSelecting, m_Interactable);
+        }
+</pre>
 
 # Sources
 
