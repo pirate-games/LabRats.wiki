@@ -22,7 +22,7 @@ Finally, we have our own audio system that works similarly to FMOD. => audio sys
 
 * [Systems](https://github.com/pirate-games/LabRats/wiki/Systems)
 
-* [Multiplayer](https://github.com/pirate-games/LabRats/wiki/Git-rules)
+* [Multiplayer](https://github.com/pirate-games/LabRats/wiki/Multiplayer)
 
 ***
 
