@@ -2,7 +2,7 @@
 
 ***
 ## Introductory
-LabRats is a game part of the Smart Education Lab project. LabRats is a multiplayer VR escape room where players must solve puzzles in order to find the keys to escape. It's a game designed to excite high school students the wonders of science and chemistry. The puzzles are based on chemical concepts has been discussed with high school chemistry teachers. 
+LabRats is a game part of the Smart Education Lab project. LabRats is a multiplayer VR escape room where players must solve puzzles in order to find the keys to escape. It's a game designed to make high school students enthusiastic about chemistry. The puzzles 
 
 The full core of the design can be found on this page:
 
