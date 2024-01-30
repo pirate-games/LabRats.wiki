@@ -101,7 +101,7 @@ The `XRMultiplayerScript` is a script we wrote that allows for ownership to be t
 
 ## Custom Sockets & Knobs
 
-The original XRKnob from the Unity XR library does not work with netcode so we wrote an extra script that can be attached to the knob to synch the value variable between clients. The value is synched by rpcs to the clients when the value is changed.
+The original XRKnob from the Unity XR library does not work with netcode so we wrote an extra script that can be attached to the knob to synch the value variable between clients. The value is synched by sending rpcs to the clients when the value is changed. Unfortunately we were unable to chenge the value to a NetworkVariable because the XRKnob already inherits from the XRBaseInteractible and can not inherit from a network behaviour.
 
 For the socket interactor only the select entered event works, when grabbing an item out the object gets desynchronised, to avoid this we wrote a new socket script that snaps the position of an object to a given transform, because the new socket doesn't hold on to the object it does not cause a desynch.
 
