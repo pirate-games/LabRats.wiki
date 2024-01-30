@@ -96,9 +96,12 @@ Example (SynchKnob.cs):
 ## Grab Interactbles
 Normally, grabbing objects in VR is only permissible on the server-side of the network, which is in our case the player that hosts. Clients are therefore unable to interact with objects without measures being taken to help remedy this issue. In order to share this permission, you will have to add the `XRMultiplayerScript` to the object in question. 
 
-The `XRMultiplayerScript` is a script we wrote that allows for ownership to be transferred from objects over the server. This is done by sending server rpc's when an object is grabbed and released. In order to make this work in Unity you will need to do add the following events in the xr grab interactable of the object: 
+The `XRMultiplayerScript` is a script we wrote that allows for ownership to be transferred from objects over the server. This is done by sending server rpc's when an object is grabbed and released. In order to make this work in Unity you will need to add the following events in the xr grab interactable of the object: 
 
 ![image](https://github.com/pirate-games/LabRats/assets/64902177/05721ab3-7a74-4f83-bd48-7ade2ec3cf5a)
+
+## Custom Sockets & Knobs
+
 
 # Sources
 
