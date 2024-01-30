@@ -68,7 +68,7 @@ The tool room is created to solve only one puzzle, which is the code to the safe
 
 The safe with the hint is in the end of the room, so the players can look around the room, see what is all in there, find the safe and the hint, and then try to figure it out with everything in the room. In the safe is a steel block, which is needed for the final puzzle.
 
-*** Oven puzzle (in the game)
+### Oven puzzle (in the game)
 This is the final puzzle, which can only be done after the steam and tool room puzzles are solved, because they reward steel blocks that need to be melted in the oven. There are a bunch of things that need to be done for this oven to melt steel into a key:
 
 * At the top of the oven is a big door that can be openened, the players can place whatever in there, but only the steel blocks are allowed in there and everything else gets thrown out in the selection process.
@@ -79,5 +79,5 @@ Once these steps are done, the melted steel is poured and a key appears.
 
 There are a total of 2 hints for this puzzle, one for the functionality of the oven and one for the temperature.
 
-*** The ending
+### The ending
 Finally when all the puzzles are completed and the key has been created, the players can insert it into the exit door and escape the lab! The players still have freedom to roam the lab, but that is all for our game loop.
