@@ -13,13 +13,11 @@ The full core of the design can be found on this page:
 ## Getting Started
 When adding new puzzles or features into the game, there are a few things you will have to understand before you can begin.
 
-Most important is the multiplayer implementation. In order to implement multiplayer into the game, there are steps that you need to take in order to sync objects, values and gameplay for both the host and the client. 
+Most important is the multiplayer implementation. In order to implement multiplayer into the game, there are steps that you need to take in order to sync objects, values and gameplay for both the host and the client. Check out this page for the steps required in order for objects to function in multiplayer:
 
 * [Multiplayer](https://github.com/pirate-games/LabRats/wiki/Multiplayer)
 
-There are several systems present in the project. Whenever implementing puzzles that have to do directly with elements and their properties, instructions can be found on this page => look to element system & Element Trigger.
-
-Finally, we have our own audio system that works similarly to FMOD (but that uses Unity's built-in capabilities) => audio system
+There are several systems present in the project. In the Systems page of this wiki, you can find three systems explained that are present in the game. If you would like to add a new puzzle that requires elements and their properties, I suggest checking out the 'Element Systems' part of the Systems page and the 'Trigger Detectors' page. Furthermore, we have our own audio system that works similarly to FMOD (but that uses Unity's built-in capabilities). Whenever you want to add audio in the game, I suggest looking into the 'Audio System' Segment of the Systems page.
 
 * [Systems](https://github.com/pirate-games/LabRats/wiki/Systems)
 
