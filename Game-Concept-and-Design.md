@@ -79,4 +79,5 @@ Once these steps are done, the melted steel is poured and a key appears.
 
 There are a total of 2 hints for this puzzle, one for the functionality of the oven and one for the temperature.
 
-
+*** The ending
+Finally when all the puzzles are completed and the key has been created, the players can insert it into the exit door and escape the lab! The players still have freedom to roam the lab, but that is all for our game loop.
