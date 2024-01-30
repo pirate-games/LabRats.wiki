@@ -64,4 +64,19 @@ The tool room is created to solve only one puzzle, which is the code to the safe
 
 * The first question "What element is most reactive with water?" can be answered by experimenting with the provided elements and the beakers filled with water. The answer to this question is "Lithium". And yes, there can  be multiple answers correct for this question, but lithium is the most reactive on that is provided in the lab.
 * The second question "What element produces a white-blue flame?" can be answered by experimenting with the bunson burner and the provided elements. The answer is "lead".
-* The third question "What element has the least resistance?" can we answered by exper
+* The third question "What element has the least resistance?" can we answered by experimenting with the lightbulb with wiring that has room for an element.
+
+The safe with the hint is in the end of the room, so the players can look around the room, see what is all in there, find the safe and the hint, and then try to figure it out with everything in the room. In the safe is a steel block, which is needed for the final puzzle.
+
+*** Oven puzzle (in the game)
+This is the final puzzle, which can only be done after the steam and tool room puzzles are solved, because they reward steel blocks that need to be melted in the oven. There are a bunch of things that need to be done for this oven to melt steel into a key:
+
+* At the top of the oven is a big door that can be openened, the players can place whatever in there, but only the steel blocks are allowed in there and everything else gets thrown out in the selection process.
+* At the right side of the oven is a keypad, this is for setting the right temperature. The right temperature can be found in the hint provided, which shows melting temperatures for different materials, some of which are encoded in atomic numbers, so the players have to figure that out with the help of the periodic table. Once the right temperature is inserted in the keypad, the oven turns on.
+* When the steel is melted, it still has nowhere to go, so the players have to also find the keymould and place it next to the melting cauldron.
+
+Once these steps are done, the melted steel is poured and a key appears. 
+
+There are a total of 2 hints for this puzzle, one for the functionality of the oven and one for the temperature.
+
+
