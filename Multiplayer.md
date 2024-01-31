@@ -1,8 +1,12 @@
 # Multiplayer
 
-This game is entirely multiplayer and currently uses Unity's **Netcode for GameObjects v1.7.1**. 
+This game is entirely multiplayer and currently uses Unity's **Netcode for GameObjects v1.7.1**. We also make use of Unity's relay.
 
 Here is the link to the main documentation page for [NetCode](https://docs-multiplayer.unity3d.com/netcode/current/installation/index.html).
+
+## Server Connection
+
+In short, the server connection is handled by the script 'NetworkConnector'. The Create() script handles hosting the server connection. The Join(string joinCode) makes sure players can join a server once they put in a correct code. 
 
 ## Built-in Scripts
 Netcode provides us with a few built-in scripts that we can use to synchronize the object's data in both instances (client-side & host-side) of the scene. These two scripts are:
