@@ -23,6 +23,8 @@ if you are the next team continuing this project, here are some suggestions when
 
 * When adding new rooms, perhaps another menu screen with a selection of levels. 
 
+* Visual interactions/polish
+
 
 ## Getting Started
 When adding new puzzles or features into the game, there are a few things you will have to understand before you can begin.
