@@ -1,12 +1,12 @@
-There are several systems in the game.
+There are several important systems in the game that you will have to understand before diving into development. 
 
-# Element System
+# Elements System 
 
 The periodic table is vast, containing around 118 elements. These individual elements are incorporated into the project by reading data from a JSON file and passing it on as values to a scriptable object. These scriptable objects are then generated into a file via a file path chosen by the user. If you want to adjust the values, you can adjust them individually in the scriptable objects, or adjust them in the json file then regenerate the scriptable objects via the Assets Tab > Generate Element Files. 
 
 ![image](https://github.com/pirate-games/LabRats/assets/56297035/5509a960-75fe-441d-8b01-a9bd6d410f43)
 
-A new window where you will have to provide the json, and provide the filepath where the element objects will be generated. Choosing to overwrite existing files will prevent from potential duplicates being generated whenever you're regenerating the scriptable objects.
+A new window will appear where you will have to provide the json file you wish to read, and the filepath where the element objects will be generated. Choosing to overwrite existing files will prevent from potential duplicates being generated whenever you're regenerating the scriptable objects.
 
 These scriptable objects can then be placed on an object that has the "Element Model" script attached. The object will subsequently adopt the element that was assigned to the scriptable object slot. To create a new object with an element not currently present in the scene, you can add an element prefab and switch the scriptable object in the "Element Model" script, and you are good to go. 
 
