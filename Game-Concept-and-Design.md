@@ -20,7 +20,6 @@ This game is inspired by other multiplayer games where you have to think togethe
 With one of our previous game concepts we decided to also go looking for other educative science games, mainly in VR, and took inspiration from those. Even though we ended up removing a lot of those ideas with our current game concept, there is still some of it visible in our game design. These games included:
 * Tablecraft
 * HoloLAB Champions
-* i FORGOT THE NAME OF THE GAME WITH THE FUNNY DANCING DUDES IN SPACE????
 
 ### Game flow and the puzzles
 As shown in the miro board, the game takes place in a lab environment which is divided into different sections. If you look at the left "Visual layout" you can see a simple topdown view of the lab with the sections indicated. The players start in a lobby room until there are at least two people, after which the doors open to the main room. 
