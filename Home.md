@@ -1,48 +1,35 @@
 # Lab Rats Information Hub
 
 ## Introduction
-Lab Rats is a game that was part of the Smart Education Lab project. Lab Rats is a multiplayer VR escape room where players must solve chemistry-based puzzles in order to find the key to escape. It's a game designed to make high school students enthusiastic about chemistry. 
+Lab Rats is a game that originated as a part of the Smart Education Lab project. The game is a multiplayer VR escape room where players must solve chemistry-based puzzles in order to find the key to escape. The main goal of the game is to excite high school students about chemistry, using their basis of chemistry knowledge as the foundation of each puzzle in the game.
 
 The full core of the design can be found on this page:
 
 * [Game Concept and Design](https://github.com/pirate-games/LabRats/wiki/Game-Concept-and-Design)
 
-## Potential Additions/Improvements for the next team
+## Potential Additions/Improvements
 
-if you are the next team continuing this project, here are some suggestions when continuing this project:
+Here are some suggestions for those continuing this project:
 
-* Implement a periodic table highlighter for the periodic table in the Tool Room
+* Expand the game by adding more puzzles. Currently we only use a small amount of the elements in the periodic table. There are many possibilities to build puzzles from these elements.
+* Add more fun interactable items (like the microscope & telescope we added). People that tested the game were really enthusiastic about these elements of the game. It could even be possible to build a puzzle around some of these interactables, but we will leave that up to you. 
+* Test in a classroom of high school students to ensure that the foundation of the game makes sense. We only got around time-wise to interviewing chemistry teachers. It would be interesting to see if students have a different perspective on things. 
 
-* Have CheckGrabbedObject also detect objects grabbed by the ray interactor
+## Known Bugs  & Issues
 
-* A new Escape room level featuring two or three major puzzles
-
-* A way to disconnect from the scene and reconnect afterwards
-
-* A way to restart the scene
-
-* When adding new rooms, perhaps another menu screen with a selection of levels. 
-
-* Visual interactions/polish
-
-## Known Bugs & Problems
-
-* When Players press both buttons in the join room, the game takes a long time to load due to the intro start audio file
+* When Players press both interactable buttons in the lobby room, the audio takes quite a while to load. This most likely has to do with the way that the background music is played. Currently, due to time limitations, we had to store a playlist of songs as one mp3. That is highly likely the cause of the loading delay since the file is so large. 
 
 * Key mold sometimes glitches through the stool when put in the socket next to the oven. 
 
-* Errors mentioning NetworkObject with NetworkObject children is only supported in scene. We assume there's a prefab that is causing this error.
+* There are 2 non game breaking errors mentioning ``NetworkObject with NetworkObject children is only supported in scene``. We assume there's a prefab that is causing this error due to the nature of the error. In any case, it is not a game breaking bug and has no impact on overall performance. 
 
-* Keep in mind of lightmaps and other large files when pushing. The storage limit can be filled up fairly quick which can block anyone from pushing or pulling.
+* Keep in mind of lightmaps and other large files when pushing. The storage limit can be filled up fairly quick which can block anyone from pushing or pulling. We recommend everyone to bake lightmaps individually to prevent issues with the LFS or storage limitations of GitHub/GitLab.
 
-* The multiplayer in our game can quickly break when working with school wifi. Our solution was to use a hotspot with one of the systems. We assume it's due to HvA's network security that the multiplayer breaks in the game. The joining player gets spawned but is not updated for the host. Solutions or potential things to look into is diving deeper into Netcode's framework, trying a VPN, or trying out other multiplayer solutions such as photon or mirror. 
+* The multiplayer in our game is sensitive when working with school wifi. Our solution was to use a hotspot with one of the systems. We assume it's due to HvA's network security that the multiplayer breaks in the game, since the game runs perfectly fine at home and via other networks. The joining player gets spawned but is not updated for the host. Solutions or potential things to look into is diving deeper into Netcode's framework, trying a VPN, or trying out other multiplayer solutions such as photon or mirror. 
 
-* Bottles and other intractable objects have latency in the client side.
+* During the steam puzzle, when a client-side tries to pick up the steel block at the end of the puzzle, a small bug happens where the client gets launched a little upwards, and can potentially fall into the vat where they can't get out. 
 
-* During the steam puzzle, when a client-side tries to pick up the steel block at the end of the puzzle, a small bug happens where the client gets launched a little upwards, and can potentially fall into the vat where they can't get out.
-
-* The moment a player pulls a piece of coal out of the heating segment, it cools down instantanously. 
-
+* The moment a player pulls a piece of coal out of the heating segment, it cools down instantaneously. This can be remedied by adding a cooldown calculation or something similar. 
 
 ## Getting Started
 When adding new puzzles or features into the game, there are a few things you will have to understand before you can begin.
