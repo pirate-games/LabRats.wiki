@@ -2,7 +2,7 @@
 ### Assignment
 The assignment was created by the teachers at the Smart education lab, and described that we had the freedom to design and create a __prototype__ of an educational game/application using Emergent technology for STEAM education. For those that don't know, STEAM means Science, technology, engineering, art, and maths. We spent a few weeks designing and brainstorming a game, while also discussing it with our client form the Smart education lab, Anders Bouwer. All together with our coach, Karel Millenaar, we decided to create Lab Rats, with VR and gamified education as our emergent technologies.
 
-### Lab rats in a nutshell
+### Lab Rats in a nutshell
 Lab Rats is a VR multiplayer escape room based in a lab setting, where the players have to work together to solve puzzles and escape the lab. The lab is filled with puzzles and experiments, so the players are using science and chemistry to create their key to escape. The game can be played without any knowledge in science or chemistry at all, with the help of the hints provided with every puzzle. 
 
 ### Target audience
@@ -73,7 +73,7 @@ This is the final puzzle, which can only be done after the steam and tool room p
 
 * At the top of the oven is a big door that can be openened, the players can place whatever in there, but only the steel blocks are allowed in there and everything else gets thrown out in the selection process.
 * At the right side of the oven is a keypad, this is for setting the right temperature. The right temperature can be found in the hint provided, which shows melting temperatures for different materials, some of which are encoded in atomic numbers, so the players have to figure that out with the help of the periodic table. Once the right temperature is inserted in the keypad, the oven turns on.
-* When the steel is melted, it still has nowhere to go, so the players have to also find the keymould and place it next to the melting cauldron.
+* When the steel is melted, it still has nowhere to go, so the players have to also find the key mould and place it next to the melting cauldron.
 
 Once these steps are done, the melted steel is poured and a key appears. 
 
